@@ -1,0 +1,161 @@
+.header {
+  width: 100%;
+  background: #004f7c;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  width: 95%;
+  max-width: 1500px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.logo-block {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  cursor: pointer;
+}
+
+.logo-image {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.logo-text {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-link {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  color: #ff9800;
+}
+
+.user-block {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-name {
+  border: none;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.user-name:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.logout-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  color: #ff9800;
+}
+
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 0;
+  }
+
+  .logo-image {
+    width: 72px;
+    height: 72px;
+  }
+
+  .logo-text {
+    font-size: 28px;
+  }
+
+  .nav-menu {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 26px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    position: static;
+  }
+
+  .header-container {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .logo-block {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .logo-image {
+    width: 64px;
+    height: 64px;
+  }
+
+  .logo-text {
+    font-size: 26px;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .nav-link {
+    font-size: 17px;
+  }
+
+  .user-block {
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .user-name,
+  .logout-btn {
+    font-size: 16px;
+  }
+}

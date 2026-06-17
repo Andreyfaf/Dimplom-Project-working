@@ -1,0 +1,732 @@
+/* ===== CONTAINER ===== */
+.container {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+/* ===== HERO ===== */
+.hero {
+  width: 100%;
+  height: 550px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-text {
+  width: 800px;
+  background: rgba(0,0,0,0.45);
+  padding: 50px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.hero-text h2 {
+  font-size: 44px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 22px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  padding: 14px 28px;
+  background: #f7931e;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* ===== APP POPUP ===== */
+.app-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.app-popup {
+  position: relative;
+  width: min(420px, 100%);
+  padding: 34px 28px 28px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.24);
+}
+
+.app-popup-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  background: transparent;
+  color: #666;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.app-popup h2 {
+  margin: 0 0 14px;
+  color: #004d7a;
+  font-size: 28px;
+}
+
+.app-popup p {
+  margin: 0 0 24px;
+  color: #333;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.app-popup-button {
+  min-width: 130px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #f7931e;
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.app-popup-button:hover {
+  background: #df7f12;
+}
+
+/* ===== CONTACTS ===== */
+.contacts {
+  width: 100%;
+  background: #004d7a;
+  color: white;
+  padding: 90px 0;
+  text-align: center;
+}
+
+.contacts-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.contact-person {
+  flex: 1 1 280px;
+  max-width: 360px;
+  background: white;
+  color: #333;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+/* ===== РЕМОНТ ===== */
+.repair-service {
+  padding: 70px 0;
+  background: #f8f9fa;
+}
+
+.repair-service h2 {
+  text-align: center;
+  color: #004d7a;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.repair-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* Города */
+.cities-block {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 50px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.cities-title {
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #004d7a;
+}
+
+.cities-tags {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.city-tag {
+  background: #004d7a;
+  color: white;
+  padding: 6px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+}
+
+/* Карточки услуг */
+.repair-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.repair-card {
+  flex: 1 1 240px;
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  position: relative;
+  transition: box-shadow 0.2s;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.repair-card:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.popular-tag {
+  position: absolute;
+  top: -10px;
+  right: 15px;
+  background: #f7931e;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.repair-card h3 {
+  color: #004d7a;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.repair-card p {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+  min-height: 50px;
+}
+
+.repair-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #f7931e;
+  margin-bottom: 8px;
+}
+
+.repair-time {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.repair-order-btn {
+  width: 100%;
+  padding: 10px;
+  background: #004d7a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.repair-order-btn:hover {
+  background: #003a5c;
+}
+
+/* Преимущества */
+.advantages-block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.advantage-item {
+  flex: 1 1 200px;
+  text-align: center;
+}
+
+.advantage-item span {
+  font-size: 32px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.advantage-item p {
+  color: #555;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Форма */
+.repair-form-page {
+  padding: 50px 0;
+  min-height: 60vh;
+}
+
+.repair-form-container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.repair-form-container h2 {
+  color: #004d7a;
+  margin-bottom: 8px;
+}
+
+.service-price {
+  color: #f7931e;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.repair-form-container .form-group {
+  margin-bottom: 20px;
+}
+
+.repair-form-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.repair-form-container input,
+.repair-form-container select,
+.repair-form-container textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.repair-form-container input:focus,
+.repair-form-container select:focus,
+.repair-form-container textarea:focus {
+  outline: none;
+  border-color: #f7931e;
+}
+
+.submit-repair-btn {
+  width: 100%;
+  padding: 12px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.submit-repair-btn:hover {
+  background: #218838;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #004d7a;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  display: inline-block;
+}
+
+.back-btn:hover {
+  color: #f7931e;
+}
+
+/* Адаптив */
+@media (max-width: 1024px) {
+  .hero {
+    height: 460px;
+  }
+
+  .hero-text {
+    width: 90%;
+    padding: 40px;
+  }
+
+  .hero-text h2 {
+    font-size: 36px;
+  }
+
+  .repair-card {
+    flex-basis: 45%;
+  }
+  
+  .advantage-item {
+    flex-basis: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 24px, 1200px);
+  }
+
+  .hero {
+    height: 380px;
+    padding: 0 12px;
+  }
+
+  .hero-text {
+    width: 100%;
+    padding: 28px 20px;
+  }
+
+  .hero-text h2 {
+    font-size: 28px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    padding: 12px 22px;
+  }
+
+  .contacts {
+    padding: 60px 0;
+  }
+
+  .contacts-grid {
+    gap: 20px;
+  }
+
+  .contact-person {
+    max-width: none;
+  }
+
+  .repair-service {
+    padding: 50px 0;
+  }
+
+  .repair-service h2 {
+    font-size: 28px;
+  }
+
+  .repair-subtitle {
+    margin-bottom: 28px;
+  }
+
+  .repair-card {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  
+  .advantage-item {
+    flex-basis: 100%;
+  }
+
+  .advantages-block {
+    gap: 15px;
+  }
+  
+  .cities-tags {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .city-tag {
+    display: inline-block;
+    width: 120px;
+  }
+  
+  .repair-form-container {
+    padding: 25px;
+  }
+}
+
+/* ===== MODERN CART ===== */
+
+.cart-page {
+  padding: 60px 0;
+  background: #f5f7fa;
+  min-height: 80vh;
+}
+
+.cart-title {
+  font-size: 42px;
+  margin-bottom: 40px;
+  color: #003b73;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.cart-item-modern {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s;
+}
+
+.cart-item-modern:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.10);
+}
+
+.cart-item-left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.cart-item-image {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #f3f3f3;
+}
+
+.cart-item-modern h3 {
+  font-size: 30px;
+  color: #003b73;
+  margin-bottom: 12px;
+}
+
+.cart-price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #f7931e;
+}
+
+.cart-total-modern {
+  margin-top: 40px;
+
+  background: white;
+  border-radius: 16px;
+
+  padding: 35px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.cart-total-modern h3 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  text-align: right;
+  color: #003b73;
+}
+
+.cart-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.clear-btn,
+.order-btn,
+.submit-order-btn,
+.cancel-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 15px 28px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.clear-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.order-btn,
+.submit-order-btn {
+  background: #28a745;
+  color: white;
+}
+
+.cancel-btn {
+  background: #6c757d;
+  color: white;
+}
+
+.clear-btn:hover,
+.order-btn:hover,
+.submit-order-btn:hover,
+.cancel-btn:hover {
+  opacity: 0.9;
+}
+
+.order-form-modern {
+  max-width: 600px;
+  margin: 0 auto;
+
+  background: white;
+  padding: 40px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.order-form-modern .form-group {
+  margin-bottom: 25px;
+}
+
+.order-form-modern label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.order-form-modern input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.empty-cart {
+  background: white;
+  padding: 80px 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.empty-cart h2 {
+  margin-bottom: 15px;
+  color: #003b73;
+}
+
+.empty-cart p {
+  color: #777;
+}
+
+.cart-auth-page {
+  padding: 100px 0;
+  text-align: center;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+  .cart-page {
+    padding: 40px 0;
+  }
+
+  .cart-item-modern {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .cart-item-left {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  .cart-buttons {
+    flex-direction: column;
+  }
+
+  .cart-buttons button {
+    width: 100%;
+  }
+
+  .cart-title {
+    font-size: 32px;
+    margin-bottom: 28px;
+  }
+
+  .cart-total-modern h3 {
+    font-size: 28px;
+    text-align: left;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 330px;
+  }
+
+  .hero-text h2 {
+    font-size: 24px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+
+  .cart-item-modern,
+  .cart-total-modern,
+  .order-form-modern,
+  .repair-form-container {
+    padding: 20px;
+  }
+
+  .cart-item-modern h3 {
+    font-size: 24px;
+  }
+
+  .cart-price {
+    font-size: 24px;
+  }
+}
